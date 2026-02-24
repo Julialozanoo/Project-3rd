@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Account Creation</title>
+
+    <link rel="stylesheet" href="https://pyscript.net/releases/2025.7.3/core.css">
+    <script type="module" src="https://pyscript.net/releases/2025.7.3/core.js"></script>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #c6f7f7;
+            margin: 0;
+            padding: 0;
+        }
+
+        .navbar {
+            background-color: #c4ecf1;
+            padding: 10px 20px;
+            display: flex;               
+            justify-content: flex-end;
+        }
+
+        .navbar a {
+            color: rgb(172, 238, 255);
+            text-decoration: none;
+            margin-left: 20px;
+            font-weight: bold;
+        }
+
+        .navbar a:hover {
+            text-decoration: underline;
+        }
+
+        .form-box {
+            background: white;
+            width: 350px;
+            padding: 20px;
+            margin: 50px auto;
+            border-radius: 10px;
+            box-shadow: 0 5px 10px rgba(0,0,0,0.2);
+        }
+
+        input {
+            width: 100%;
+            padding: 8px;
+        }
+
+        button {
+            width: 100%;
+            padding: 14px;
+            background: rgb(255, 255, 255);
+            border: none;
+            border-radius: 5px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="navbar">
+    <a href="background.html">Home</a>
+    <a href="sign.html">Sign up</a>
+    <a href="index.html">Team Checker</a>
+    <a href="players.html">Players</a>
+</div>
+
+<div class="form-box">
+    <h2>Create Account</h2>
+
+    <form method="POST">
+        Username:<br>
+        <input type="text" name="username" required><br><br>
+
+        Password:<br>
+        <input type="password" name="password" required><br><br>
+
+        <button type="submit">Create Account</button>
+    </form>
+</div>
+
+</body>
+</html>

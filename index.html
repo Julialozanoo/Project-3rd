@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="https://pyscript.net/releases/2025.7.3/core.css">
+    <script type="module" src="https://pyscript.net/releases/2025.7.3/core.js"></script>
+    <title>Intramurals Teams</title>
+
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #e9f1ff, #d6e3fa);
+            padding: 40px;
+        }
+        .navbar {
+            background-color: #d4f4f5;
+            color: rgb(255, 255, 255);
+            padding: 10px 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-family: 'Times New Roman', Times, serif;
+        }
+        .navbar a {
+            color: rgb(19, 18, 18);
+            text-decoration: none;
+            margin-left: 20px;
+        }
+        .navbar a:hover {
+            text-decoration: underline;
+        }
+        .container {
+            background: white;
+            padding: 25px;
+            max-width: 430px;
+            margin: auto;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+        }
+        h2 {
+            text-align: center;
+            color: #0d0e0d;
+            margin-bottom: 20px;
+        }
+        label {
+            font-size: 14px;
+            color: #101111;
+        }
+        select {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            border-radius: 6px;
+            border: 1px solid #ccc;
+        }
+        button {
+            margin-top: 20px;
+            padding: 12px;
+            width: 100%;
+            font-size: 15px;
+            font-weight: bold;
+            border: none;
+            border-radius: 8px;
+            background: #686868;
+            color: rgb(27, 26, 26);
+            cursor: pointer;
+        }
+        button:hover {
+            background: #ffffff;
+        }
+        #result {
+            margin-top: 18px;
+            padding: 12px;
+            border-radius: 8px;
+            background: #f0f4ff;
+            color: rgb(21, 21, 22);
+            font-weight: bold;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="navbar">
+    <h2>Intramurals</h2>
+    <div>
+        <a href="background.html">Home</a>
+        <a href="sign.html">Sign up</a>
+        <a href="index.html">Team Checker</a>
+        <a href=".html">Players</a>
+    </div>
+</div>
+
+<div class="container">
+    <h2>Intramurals</h2>
+
+    <label>
+        Registered Online:
+        <select id="registered">
+            <option value="select">Select</option>
+            <option value="Yes">Yes</option>
+            <option value="No">No</option>
+        </select>
+    </label><br><br>
+
+    <label>
+        Medical Clearance:
+        <select id="medical">
+            <option value="select">Select</option>
+            <option value="Yes">Yes</option>
+            <option value="No">No</option>
+        </select>
+    </label><br><br>
+
+    <label>
+        Grade Level:
+        <select id="grade">
+            <option value="">Select Grade</option>
+            <option value="7">Grade 7</option>
+            <option value="8">Grade 8</option>
+            <option value="9">Grade 9</option>
+            <option value="10">Grade 10</option>
+        </select>
+    </label><br><br>
+
+    <label>
+        Section:
+        <select id="section">
+            <option value="">Select Section</option>
+            <option value="Topaz">Topaz</option>
+            <option value="Emerald">Emerald</option>
+            <option value="Ruby">Ruby</option>
+            <option value="Sapphire">Sapphire</option>
+        </select>
+    </label><br><br>
+
+    <button py-click="check_eligibility()">Check Eligibility</button>
+
+    <div id="result"></div>
+</div>
+
+<py-script src="main.py"></py-script>
+
+</body>
+</html>
